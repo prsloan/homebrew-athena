@@ -21,6 +21,7 @@ cask "athena-patch-client" do
 
   caveats <<~EOS
     Athena Patch needs CrossOver and NotProton 1.3.0 or newer.
-    Open the app, go to Diagnostics, then use Sync Payloads and Install Athena Hook.
+    Open the app, choose System Readiness in the sidebar, then use Sync Payloads and
+    Install Athena Hook. After that, pick a game and choose Apply Latest Patch.
   EOS
 end
