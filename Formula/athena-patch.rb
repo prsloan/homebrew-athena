@@ -3,8 +3,8 @@
 class AthenaPatch < Formula
   desc "Headless patching interface and CLI for Windows games on Apple Silicon"
   homepage "https://github.com/prsloan/AthenaPatchProject"
-  url "https://github.com/prsloan/AthenaPatchProject/releases/download/v0.2.0/athena-patch-v0.2.0-macos.tar.gz"
-  sha256 "3929d845e14f5cb103920a296ef2b774d5a609fea21bcce1cb47f9af4ae09fe4"
+  url "https://github.com/prsloan/AthenaPatchProject/releases/download/v0.2.1/athena-patch-v0.2.1-macos.tar.gz"
+  sha256 "f6ebce13531a26096502f35aa98a034b930c6fbc39d13fd5d869876fee6c4025"
   license "GPL-3.0-or-later"
 
   depends_on arch: :arm64
@@ -22,9 +22,9 @@ class AthenaPatch < Formula
 
       Quick start:
         athena-patch doctor              # Check what is installed and what is missing
-        athena-patch fetch-payloads      # Download SHA-256 verified release payloads
         athena-patch install-hook        # Register Athena Patch's NotProton plugin
-        athena-patch status --all        # Inspect detected Steam games
+        athena-patch status --all        # List detected Steam games and their ids
+        athena-patch apply <game-id>     # Download and apply a game's fix
     EOS
   end
 

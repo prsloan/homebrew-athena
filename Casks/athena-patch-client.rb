@@ -1,8 +1,8 @@
 # Rendered by scripts/render-homebrew.sh from packaging/homebrew/ in prsloan/AthenaPatchProject.
 # Edit the template there, not the copy in the tap.
 cask "athena-patch-client" do
-  version "0.2.0"
-  sha256 "adabe4b1622ef4d4baafc5a2a1a6d5e56b0b467d7de41a6b182a30726cefc75d"
+  version "0.2.1"
+  sha256 "7aa0ab9a90af717d03c6ae44dfc447e298df7e466802a3dfe795a239f65c3d7e"
 
   url "https://github.com/prsloan/AthenaPatchProject/releases/download/v#{version}/AthenaPatchClient-v#{version}.zip"
   name "Athena Patch Client"
@@ -22,7 +22,7 @@ cask "athena-patch-client" do
 
   caveats <<~EOS
     Athena Patch needs CrossOver and NotProton 1.3.0 or newer.
-    Open the app, choose System Readiness in the sidebar, then use Sync Payloads and
-    Install Athena Hook. After that, pick a game and choose Apply Latest Patch.
+    Open the app, choose System Readiness in the sidebar, then use Install Athena Hook.
+    After that, pick a game and choose Apply Latest Patch.
   EOS
 end
