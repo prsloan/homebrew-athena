@@ -1,0 +1,26 @@
+# Generated from packaging/homebrew/athena-patch-client.rb in prsloan/AthenaPatchProject. Do not edit here.
+cask "athena-patch-client" do
+  version "0.2.0"
+  sha256 "adabe4b1622ef4d4baafc5a2a1a6d5e56b0b467d7de41a6b182a30726cefc75d"
+
+  url "https://github.com/prsloan/AthenaPatchProject/releases/download/v#{version}/AthenaPatchClient-v#{version}.zip"
+  name "Athena Patch Client"
+  desc "Patching client for Windows games run through CrossOver and NotProton"
+  homepage "https://github.com/prsloan/AthenaPatchProject"
+
+  depends_on arch: :arm64
+  depends_on macos: :sonoma
+
+  app "Athena Patch Client.app"
+
+  zap trash: [
+    "~/Library/Application Support/AthenaPatch",
+    "~/Library/LaunchAgents/com.prsloan.athena-patch.update-checker.plist",
+    "~/Library/Preferences/com.prsloan.athena-patch-client.plist",
+  ]
+
+  caveats <<~EOS
+    Athena Patch needs CrossOver and NotProton 1.3.0 or newer.
+    Open the app, go to Diagnostics, then use Sync Payloads and Install Athena Hook.
+  EOS
+end
