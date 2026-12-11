@@ -1,4 +1,5 @@
-# Generated from packaging/homebrew/athena-patch.rb in prsloan/AthenaPatchProject. Do not edit here.
+# Rendered by scripts/render-homebrew.sh from packaging/homebrew/ in prsloan/AthenaPatchProject.
+# Edit the template there, not the copy in the tap.
 class AthenaPatch < Formula
   desc "Headless patching interface and CLI for Windows games on Apple Silicon"
   homepage "https://github.com/prsloan/AthenaPatchProject"
