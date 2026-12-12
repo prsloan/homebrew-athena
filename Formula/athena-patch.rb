@@ -3,8 +3,8 @@
 class AthenaPatch < Formula
   desc "Headless patching interface and CLI for Windows games on Apple Silicon"
   homepage "https://github.com/prsloan/AthenaPatchProject"
-  url "https://github.com/prsloan/AthenaPatchProject/releases/download/v0.3.0/athena-patch-v0.3.0-macos.tar.gz"
-  sha256 "5f8b6e217b2c2499603d43e70348d14f41f8c499f76f7f1ed7f803941051b405"
+  url "https://github.com/prsloan/AthenaPatchProject/releases/download/v0.3.1/athena-patch-v0.3.1-macos.tar.gz"
+  sha256 "7458bf8d2050adf199ad94e03c7be70668a6ee50fd8510feb08a182311ae9b4c"
   license "GPL-3.0-or-later"
 
   depends_on arch: :arm64
