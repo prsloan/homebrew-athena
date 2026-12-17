@@ -1,8 +1,8 @@
 # Rendered by scripts/render-homebrew.sh from packaging/homebrew/ in prsloan/AthenaPatchProject.
 # Edit the template there, not the copy in the tap.
 cask "athena-patch-client" do
-  version "0.4.1"
-  sha256 "e680c7e928a254a9fd652523b75f9f24c15b2c90ac9058b171c1f1d0f50fee27"
+  version "0.4.2"
+  sha256 "80d4536ee4019b3cb0c85bac6e525c7dc773ae96a6ef54d7e650ee64446043df"
 
   url "https://github.com/prsloan/AthenaPatchProject/releases/download/v#{version}/AthenaPatchClient-v#{version}.zip"
   name "Athena Patch Client"
